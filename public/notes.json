@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Meeting Notes",
+    "description": "Discussion about project milestones and upcoming deadlines. Need to follow up with the design team.",
+    "category": "Work",
+    "createdAt": "2025-01-12T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Grocery List",
+    "description": "Milk, eggs, bread, vegetables, fruits, and some snacks for the weekend.",
+    "category": "Personal",
+    "createdAt": "2025-01-11T14:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "App Idea",
+    "description": "A productivity app that combines task management with time tracking. Could integrate with calendar apps.",
+    "category": "Ideas",
+    "createdAt": "2025-01-10T16:45:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Project Timeline",
+    "description": "Q1 goals: Complete MVP by end of February, user testing in March, launch in April.",
+    "category": "Work",
+    "createdAt": "2025-01-09T10:15:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Weekend Plans",
+    "description": "Saturday: Hiking trip, Sunday: Family dinner and movie night.",
+    "category": "Personal",
+    "createdAt": "2025-01-08T18:20:00Z"
+  }
+]
+
